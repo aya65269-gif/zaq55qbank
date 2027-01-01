@@ -244,6 +244,9 @@
           </div>
 
           <div id="q-stem" class="text-[16px] sm:text-[17px] text-slate-900 font-medium leading-relaxed mb-6 whitespace-pre-line"></div>
+          <div id="q-image-box" class="hidden mb-6 rounded-xl overflow-hidden border border-slate-200 bg-slate-50 p-2 text-center">
+            <img id="q-image" src="" alt="Question visual" class="max-w-full max-h-96 mx-auto rounded-lg object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x400/e2e8f0/475569?text=Image+Not+Found';" />
+          </div>
           <div id="q-options" class="space-y-3"></div>
 
           <div id="q-explanation-box" class="hidden mt-6 p-5 rounded-xl border fade-in">
@@ -295,6 +298,7 @@
             <button id="btn-copy-example" type="button" class="text-xs font-semibold text-medical-600 hover:text-medical-700 cursor-pointer">Copy Example</button>
           </div>
           <pre id="format-example" class="text-xs text-slate-700 font-mono whitespace-pre-wrap leading-relaxed">Q1. A 4-year-old boy presents with barking cough and inspiratory stridor at night. What is the best initial treatment?
+Image: https://placehold.co/600x300/eff6ff/1d4ed8?text=Sample+X-Ray
 A) Oral amoxicillin
 B) Nebulized epinephrine and dexamethasone
 C) Inhaled albuterol
@@ -1983,6 +1987,16 @@ Explanation: Classic presentation of croup (parainfluenza virus). Dexamethasone 
 
       document.getElementById('q-stem').textContent = q.stem;
 
+      const imgBox = document.getElementById('q-image-box');
+      const imgEl = document.getElementById('q-image');
+      if (q.image && q.image.trim()) {
+        imgEl.src = q.image.trim();
+        imgBox.classList.remove('hidden');
+      } else {
+        imgEl.src = '';
+        imgBox.classList.add('hidden');
+      }
+
       const optionsContainer = document.getElementById('q-options');
       optionsContainer.innerHTML = '';
       q.options.forEach((optText, optIdx) => {
@@ -2054,12 +2068,15 @@ Explanation: Classic presentation of croup (parainfluenza virus). Dexamethasone 
 
       blocks.forEach((block, idx) => {
         const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
-        let stemLines = [], options = [], answerLetter = null, explanationLines = [], section = 'stem';
+        let stemLines = [], imageUrl = '', options = [], answerLetter = null, explanationLines = [], section = 'stem';
         lines.forEach((line) => {
+          const imgMatch = line.match(/^(?:Image|Img)\s*:\s*(.+)$/i);
           const ansMatch = line.match(/^Answer\s*:\s*([A-E])/i);
           const expMatch = line.match(/^Explanation\s*:\s*(.*)$/i);
           const optMatch = line.match(/^([A-E])[\)\.]\s*(.+)$/);
-          if (ansMatch) {
+          if (imgMatch) {
+            imageUrl = imgMatch[1].trim();
+          } else if (ansMatch) {
             answerLetter = ansMatch[1].toUpperCase();
             section = 'answer';
           } else if (expMatch) {
@@ -2079,6 +2096,7 @@ Explanation: Classic presentation of croup (parainfluenza virus). Dexamethasone 
             id: idx + 1,
             specialty: 'Custom Bank',
             stem: stemLines.join(' ').trim(),
+            image: imageUrl || undefined,
             options,
             correctIndex: letterMap[answerLetter],
             explanation: explanationLines.join(' ').trim() || 'See your study notes for details.'

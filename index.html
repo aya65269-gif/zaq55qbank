@@ -117,6 +117,17 @@
             id="lesson-select"
             class="max-w-[200px] sm:max-w-[260px] rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm font-semibold text-slate-800 focus:border-medical-500 focus:ring-2 focus:ring-medical-100 outline-none cursor-pointer"
           ></select>
+          <button
+            id="btn-copy-link"
+            type="button"
+            class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-50 text-medical-600 text-xs font-semibold transition cursor-pointer whitespace-nowrap flex items-center gap-1"
+            title="Copy direct link to this lesson"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+            </svg>
+            <span>Copy Link</span>
+          </button>
         </div>
 
         <div class="flex items-center gap-1.5" role="tablist" aria-label="Question filters">
@@ -225,6 +236,9 @@
           </div>
 
           <div id="q-stem" class="text-[16px] sm:text-[17px] text-slate-900 font-medium leading-relaxed mb-6 whitespace-pre-line"></div>
+          <div id="q-image-box" class="hidden mb-6 rounded-xl overflow-hidden border border-slate-200 bg-slate-50 p-2 text-center">
+            <img id="q-image" src="" alt="Question visual" class="max-w-full max-h-96 mx-auto rounded-lg object-contain" onerror="this.onerror=null; this.src='https://placehold.co/600x400/e2e8f0/475569?text=Image+Not+Found';" />
+          </div>
           <div id="q-options" class="space-y-3"></div>
 
           <div id="q-explanation-box" class="hidden mt-6 p-5 rounded-xl border fade-in">
@@ -1640,13 +1654,24 @@
       } catch (e) {
         console.warn('Could not load student progress:', e);
       }
+
+      // Override active lesson if ?lesson=ID is provided in the URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const lessonParam = urlParams.get('lesson');
+      if (lessonParam && PRELOADED_LESSONS.some((l) => l.id === lessonParam)) {
+        state.activeLessonId = lessonParam;
+        state.filter = 'all';
+        state.currentIndex = 0;
+      }
     }
 
-    function saveState() {
+    function updateUrlForLesson(lessonId) {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        const url = new URL(window.location.href);
+        url.searchParams.set('lesson', lessonId);
+        window.history.replaceState({}, '', url);
       } catch (e) {
-        console.warn('Could not save student progress:', e);
+        console.warn('Could not update URL:', e);
       }
     }
 
@@ -1811,6 +1836,16 @@
 
       document.getElementById('q-stem').textContent = q.stem;
 
+      const imgBox = document.getElementById('q-image-box');
+      const imgEl = document.getElementById('q-image');
+      if (q.image && q.image.trim()) {
+        imgEl.src = q.image.trim();
+        imgBox.classList.remove('hidden');
+      } else {
+        imgEl.src = '';
+        imgBox.classList.add('hidden');
+      }
+
       const optionsContainer = document.getElementById('q-options');
       optionsContainer.innerHTML = '';
       q.options.forEach((optText, optIdx) => {
@@ -1874,8 +1909,22 @@
       state.activeLessonId = e.target.value;
       state.filter = 'all';
       state.currentIndex = 0;
+      updateUrlForLesson(state.activeLessonId);
       saveState();
       renderAll();
+    });
+
+    document.getElementById('btn-copy-link').addEventListener('click', () => {
+      const lesson = getActiveLesson();
+      const url = new URL(window.location.href);
+      url.searchParams.set('lesson', lesson.id);
+      const temp = document.createElement('textarea');
+      temp.value = url.toString();
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast(`Copied link for "${lesson.name}"!`);
     });
 
     document.querySelectorAll('.filter-tab').forEach((btn) => {
