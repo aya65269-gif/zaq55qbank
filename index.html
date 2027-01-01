@@ -261,7 +261,7 @@
   <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-medium shadow-lg fade-in"></div>
 
   <script>
-    const STORAGE_KEY = 'fateen_student_progress_v1';
+    const STORAGE_KEY = 'fateen_student_progress_v2';
     const DEFAULT_TITLE = 'FateenUSMLE Clinical Q-Bank';
     const DEFAULT_LESSON_ID = 'lesson-1798790487527';
 
@@ -773,6 +773,836 @@
             options: ['A) Manage risk factors and resuscitate promptly', 'B) Routine antibiotics to all mothers', 'C) Delay CS in obstructed labor', 'D) Avoid fetal monitoring'],
             correctIndex: 0,
             explanation: 'Prevention relies on avoiding risk factors and timely resuscitation.'
+          }
+        ]
+      },
+      {
+        id: 'lesson-1798794406527',
+        name: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+        questions: [
+          {
+            id: 1,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A boy born at 28 weeks has grunting and retractions at 30 min of life. RR 78, HR 165, SpO2 82% on air. Mother got no steroids. What is the most likely cause?',
+            options: ['A) Meconium aspiration', 'B) Delayed clearance of lung fluid', 'C) Surfactant deficiency', 'D) Diaphragmatic hernia'],
+            correctIndex: 2,
+            explanation: 'Prematurity without antenatal steroids and early distress point to RDS from surfactant deficiency.'
+          },
+          {
+            id: 2,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 29-week girl, 2 h old, has RR 72 and nasal flaring. Breath sounds are reduced on both sides. Which chest x-ray finding is most expected?',
+            options: ['A) Reticulogranular pattern with air bronchograms', 'B) Patchy infiltrates with hyperinflation', 'C) Bowel loops in the left hemithorax', 'D) Fluid in the interlobar fissures'],
+            correctIndex: 0,
+            explanation: 'RDS causes diffuse atelectasis: low volumes, ground-glass pattern and air bronchograms.'
+          },
+          {
+            id: 3,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A woman, 27, G2P1, is in preterm labor at 30 weeks. BP 118/74, T 36.8 C, fetal HR 145. Cervix is 2 cm. Which drug best lowers the newborn\'s risk of RDS?',
+            options: ['A) Oral prednisolone', 'B) IM betamethasone', 'C) IV oxytocin', 'D) IM vitamin K'],
+            correctIndex: 1,
+            explanation: 'Antenatal betamethasone crosses the placenta and matures type II cells. Prednisolone crosses poorly.'
+          },
+          {
+            id: 4,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 31-week woman with threatened preterm birth is prescribed betamethasone for fetal lung maturity. Which regimen is standard?',
+            options: ['A) 6 mg IV once only', 'B) 8 mg IM every 8 h for 7 days', 'C) 12 mg orally daily until delivery', 'D) 12 mg IM, 2 doses 24 h apart'],
+            correctIndex: 3,
+            explanation: 'Standard: betamethasone 12 mg x2, 24 h apart, or dexamethasone 6 mg x4, 12 h apart.'
+          },
+          {
+            id: 5,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A boy is born at 36 weeks to a woman with poorly controlled diabetes. At 1 h he has grunting, RR 74. Which fetal factor most likely delayed surfactant synthesis?',
+            options: ['A) Hyperinsulinemia', 'B) Catecholamine excess', 'C) Hypercortisolemia', 'D) Hyperthyroidism'],
+            correctIndex: 0,
+            explanation: 'Fetal insulin antagonizes cortisol-driven maturation of type II pneumocytes.'
+          },
+          {
+            id: 6,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 26-week girl on CPAP 6 cm H2O at 1 h needs FiO2 0.45 to keep SpO2 92%. She breathes spontaneously. What is the next best step?',
+            options: ['A) Give IV furosemide', 'B) Start inhaled nitric oxide', 'C) Wait 12 hours and reassess', 'D) Surfactant via thin catheter'],
+            correctIndex: 3,
+            explanation: 'FiO2 of 0.30 or more on CPAP supports early surfactant, ideally by a less invasive thin catheter.'
+          },
+          {
+            id: 7,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 30-week boy is breathing at birth but has mild retractions. HR 140, SpO2 rising normally. What is the best initial respiratory support?',
+            options: ['A) Routine intubation', 'B) Nasal CPAP', 'C) Room air without support', 'D) High-frequency ventilation'],
+            correctIndex: 1,
+            explanation: 'Early CPAP keeps alveoli open and reduces the need for ventilation and later lung injury.'
+          },
+          {
+            id: 8,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'An amniocentesis is done at 33 weeks in a woman, 34, with placenta previa. Which result best indicates fetal lung maturity?',
+            options: ['A) Low saturated phosphatidylcholine', 'B) Absent phosphatidylglycerol', 'C) L/S ratio above 2', 'D) L/S ratio below 1'],
+            correctIndex: 2,
+            explanation: 'L/S above 2 suggests maturity. High, not low, saturated phosphatidylcholine also indicates maturity.'
+          },
+          {
+            id: 9,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A diabetic woman at 36 weeks has amniocentesis with an L/S ratio of 2.1. Which added marker best confirms fetal lung maturity?',
+            options: ['A) Raised alpha-fetoprotein', 'B) Phosphatidylglycerol present', 'C) Raised bilirubin', 'D) Low creatinine'],
+            correctIndex: 1,
+            explanation: 'In diabetes an L/S near 2 can mislead; phosphatidylglycerol is a reassuring marker.'
+          },
+          {
+            id: 10,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 32-week girl has RDS. A student asks which cell makes the deficient substance. What is the best answer?',
+            options: ['A) Club cell', 'B) Alveolar macrophage', 'C) Type II pneumocyte', 'D) Type I pneumocyte'],
+            correctIndex: 2,
+            explanation: 'Type II pneumocytes make surfactant and store it in lamellar bodies.'
+          },
+          {
+            id: 11,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 27-week boy has RDS with alveolar collapse. Which surfactant component is chiefly responsible for lowering surface tension?',
+            options: ['A) Dipalmitoylphosphatidylcholine', 'B) Surfactant protein A', 'C) Cholesterol', 'D) Sphingomyelin'],
+            correctIndex: 3,
+            explanation: 'DPPC (saturated lecithin) is the main surface-tension-lowering lipid. [01/01/2027 10:41 AM] Ahmed Hisham: Q12. A term girl has severe RDS from birth that only briefly responds to surfactant. A sibling died similarly. Which defect is most likely? A) Surfactant protein A excess B) Alpha-1 antitrypsin deficiency C) Cystic fibrosis D) Surfactant protein B deficiency Refractory RDS in a term infant with family history suggests SP-B or ABCA3 deficiency.'
+          },
+          {
+            id: 12,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 25-week boy ventilated for RDS suddenly has SpO2 70%, BP 35/20 and reduced breath sounds on the right. What is the most likely cause?',
+            options: ['A) Patent ductus arteriosus', 'B) Tension pneumothorax', 'C) Retinopathy of prematurity', 'D) Necrotizing enterocolitis'],
+            correctIndex: 1,
+            explanation: 'Sudden collapse with unilateral air entry on ventilation means air leak until proven otherwise.'
+          },
+          {
+            id: 13,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 27-week girl on day 4 has a bounding pulse, continuous murmur, wide pulse pressure and rising oxygen need. What is the most likely diagnosis?',
+            options: ['A) Pulmonary hemorrhage', 'B) Ventricular septal defect', 'C) Patent ductus arteriosus', 'D) Coarctation of the aorta'],
+            correctIndex: 2,
+            explanation: 'As pulmonary resistance falls, a PDA shunts left to right and worsens lung function.'
+          },
+          {
+            id: 14,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 26-week boy on day 2 becomes pale and apneic. Hematocrit falls from 48% to 32% and the fontanelle is full. What is the best next test?',
+            options: ['A) Cranial ultrasound', 'B) Lumbar puncture', 'C) Abdominal x-ray', 'D) Echocardiogram'],
+            correctIndex: 0,
+            explanation: 'Sudden anemia, apnea and full fontanelle suggest intraventricular hemorrhage.'
+          },
+          {
+            id: 15,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A girl born at 26 weeks is now 36 weeks corrected age and still needs oxygen after ventilation for RDS. What is the most likely diagnosis?',
+            options: ['A) Persistent pulmonary hypertension', 'B) Transient tachypnea', 'C) Congenital lobar emphysema', 'D) Bronchopulmonary dysplasia'],
+            correctIndex: 3,
+            explanation: 'Oxygen need at 36 weeks corrected age defines the chronic lung disease of prematurity.'
+          },
+          {
+            id: 16,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 27-week boy on oxygen for RDS is stable in the NICU. Which SpO2 target best balances retinopathy and mortality risks?',
+            options: ['A) 90 to 94 percent', 'B) 85 to 88 percent', 'C) 80 to 84 percent', 'D) 99 to 100 percent'],
+            correctIndex: 0,
+            explanation: 'Low targets raise mortality and NEC; very high levels raise retinopathy risk.'
+          },
+          {
+            id: 17,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 2-h-old 34-week boy has grunting. Mother had fever 38.9 C and prolonged rupture of membranes. CXR shows a ground-glass pattern. Next best step?',
+            options: ['A) Observe without antibiotics', 'B) Start ibuprofen', 'C) Blood culture, then ampicillin plus gentamicin', 'D) Give furosemide'],
+            correctIndex: 2,
+            explanation: 'GBS pneumonia can mimic RDS exactly, so culture and treat empirically.'
+          },
+          {
+            id: 18,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 29-week girl with RDS has progressive grunting. What is the main physiologic purpose of the grunt?',
+            options: ['A) Increase airway secretions', 'B) Speed up expiration', 'C) Reduce pulmonary blood flow', 'D) Maintain end-expiratory lung volume'],
+            correctIndex: 3,
+            explanation: 'Exhaling against a partly closed glottis creates auto-PEEP that limits alveolar collapse.'
+          },
+          {
+            id: 19,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 30-week boy with RDS has PaO2 45 mm Hg, PaCO2 62 mm Hg, pH 7.18 despite CPAP and surfactant. What is the next best step?',
+            options: ['A) Lower the CPAP pressure', 'B) Intubate and ventilate', 'C) Start oral feeds', 'D) Give bicarbonate and observe'],
+            correctIndex: 1,
+            explanation: 'Respiratory failure on noninvasive support needs ventilation; bicarbonate can raise CO2.'
+          },
+          {
+            id: 20,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A woman at 29 weeks is about to deliver. She has received betamethasone. Which added drug protects the newborn\'s brain?',
+            options: ['A) Terbutaline', 'B) Phenobarbital', 'C) Magnesium sulfate', 'D) Indomethacin'],
+            correctIndex: 2,
+            explanation: 'Magnesium before 32 weeks lowers the risk of cerebral palsy.'
+          },
+          {
+            id: 21,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 28-week girl is stable on CPAP for RDS. Which drug reduces apnea, helps avoid ventilation and lowers BPD risk?',
+            options: ['A) Morphine infusion', 'B) Caffeine citrate', 'C) Dexamethasone on day 1', 'D) Theophylline syrup'],
+            correctIndex: 1,
+            explanation: 'Early caffeine reduces apnea and BPD; early dexamethasone harms neurodevelopment.'
+          },
+          {
+            id: 22,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Four newborns are born at 35 weeks. Which maternal history gives the LOWEST risk of RDS in her infant? [01/01/2027 10:41 AM] Ahmed Hisham: A) Prolonged rupture of membranes with fetal stress',
+            options: ['B) Poorly controlled diabetes', 'C) Cesarean delivery before labor', 'D) Perinatal asphyxia'],
+            correctIndex: 0,
+            explanation: 'Chronic intrauterine stress raises cortisol and speeds surfactant maturation.'
+          },
+          {
+            id: 23,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 27-week boy receives surfactant. Within minutes SpO2 rises to 99% on FiO2 0.6 and chest rise increases. What should be done next?',
+            options: ['A) Give a second dose at once', 'B) Raise FiO2 to 1.0', 'C) Increase the peak pressure', 'D) Wean FiO2 and pressures'],
+            correctIndex: 3,
+            explanation: 'Compliance improves quickly after surfactant; wean to avoid air leak and hyperoxia.'
+          },
+          {
+            id: 24,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 24-week girl dies on day 2 of severe RDS. Which finding is expected on lung microscopy?',
+            options: ['A) Dilated lymphatics with normal alveoli', 'B) Neutrophils filling every alveolus', 'C) Eosinophilic membranes lining collapsed alveoli', 'D) Keratin and squames filling airways'],
+            correctIndex: 2,
+            explanation: 'Hyaline membranes are fibrin and necrotic cells lining airspaces. Section B: Clinical Cases Case 1: A boy is born at 28 weeks after sudden preterm labor. The mother, 22, had no antenatal care or steroids. Weight 1100 g. At 20 min: T 35.8 C, HR 168, RR 80, SpO2 78% on air, grunting, retractions, poor air entry.'
+          },
+          {
+            id: 25,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the most likely diagnosis?',
+            options: ['A) Congenital heart block', 'B) Meconium aspiration syndrome', 'C) Transient tachypnea', 'D) Respiratory distress syndrome'],
+            correctIndex: 3,
+            explanation: 'Very preterm, no steroids, early grunting and poor air entry fit RDS.'
+          },
+          {
+            id: 26,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best immediate management?',
+            options: ['A) Warm him and start CPAP with titrated O2', 'B) Delay support until x-ray', 'C) Start oral feeding', 'D) Give 100% oxygen by head box only'],
+            correctIndex: 0,
+            explanation: 'Thermal care plus early CPAP comes first; hypothermia also inactivates surfactant.'
+          },
+          {
+            id: 27,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'On CPAP he needs FiO2 0.5. What is next?',
+            options: ['A) Give furosemide', 'B) Give surfactant', 'C) Give IV dopamine', 'D) Start physiotherapy'],
+            correctIndex: 1,
+            explanation: 'Rising oxygen need on CPAP is the indication for surfactant. Case 2: A girl is born at 35 weeks by elective cesarean without labor to a woman, 31, with diabetes (HbA1c 9.4%). At 2 h: HR 158, RR 76, SpO2 86%, grunting. Glucose 32 mg/dL. CXR shows ground-glass lungs.'
+          },
+          {
+            id: 28,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which diagnosis best explains the lung findings?',
+            options: ['A) Respiratory distress syndrome', 'B) Transient tachypnea', 'C) Choanal atresia', 'D) Pneumothorax'],
+            correctIndex: 0,
+            explanation: 'Grunting with ground-glass lungs suggests RDS, favored by diabetes and no labor.'
+          },
+          {
+            id: 29,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which two mechanisms contributed most?',
+            options: ['A) High cortisol and long labor', 'B) Low insulin and membrane rupture', 'C) High fetal insulin and no labor stress', 'D) Maternal anemia and male sex'],
+            correctIndex: 2,
+            explanation: 'Insulin blocks surfactant synthesis; no labor means less cortisol surge.'
+          },
+          {
+            id: 30,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Besides respiratory support, what is needed urgently?',
+            options: ['A) IV insulin', 'B) IV dextrose', 'C) Oral water', 'D) IV calcium blocker'],
+            correctIndex: 1,
+            explanation: 'Hypoglycemia of 32 mg/dL in an infant of a diabetic mother needs prompt glucose. Case 3: A woman, 29, G1, arrives at 31 weeks with regular contractions. BP 116/70, T 36.9 C, HR 88. Cervix 3 cm, membranes intact, fetal HR 140. No bleeding or uterine tenderness.'
+          },
+          {
+            id: 31,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the most important step for fetal lungs?',
+            options: ['A) Give prophylactic indomethacin alone', 'B) Wait for spontaneous maturity', 'C) Perform immediate cesarean', 'D) Give antenatal betamethasone'],
+            correctIndex: 3,
+            explanation: 'A single steroid course is advised for likely preterm birth before 34 weeks.'
+          },
+          {
+            id: 32,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Why might a short course of tocolysis be used?',
+            options: ['A) To raise fetal insulin', 'B) To treat fetal infection', 'C) To allow time for steroids to act', 'D) To prevent delivery until term'],
+            correctIndex: 2,
+            explanation: 'Best benefit begins after 24 h; tocolysis buys time for steroids and transfer.'
+          },
+          {
+            id: 33,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'How do the steroids help the fetus?',
+            options: ['A) Increase type I cell surface tension', 'B) Increase surfactant production by type II cells', 'C) Block lung fluid absorption', 'D) Close the ductus arteriosus'],
+            correctIndex: 1,
+            explanation: 'Corticosteroids mature type II pneumocytes and improve lung structure. [01/01/2027 10:41 AM] Ahmed Hisham: Case 4: A 26-week boy was intubated for RDS and given surfactant. At 30 h he suddenly desaturates to 65%. HR 90, BP 30/15. Left chest moves poorly, heart sounds shift to the right, transillumination on the left is bright.'
+          },
+          {
+            id: 34,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the diagnosis?',
+            options: ['A) Left tension pneumothorax', 'B) Right main bronchus intubation', 'C) Intraventricular hemorrhage', 'D) Pulmonary hemorrhage'],
+            correctIndex: 0,
+            explanation: 'Bright transillumination and mediastinal shift indicate tension pneumothorax.'
+          },
+          {
+            id: 35,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the next best step?',
+            options: ['A) Wait for a CT scan', 'B) Give a second surfactant dose', 'C) Start antibiotics only', 'D) Immediate needle decompression'],
+            correctIndex: 3,
+            explanation: 'An unstable infant needs decompression without waiting for imaging, then a chest drain.'
+          },
+          {
+            id: 36,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which strategy best lowers this risk?',
+            options: ['A) Gentle volume-targeted ventilation', 'B) Avoiding surfactant', 'C) Routine deep suctioning', 'D) High peak inspiratory pressure'],
+            correctIndex: 0,
+            explanation: 'Volume targeting and early surfactant reduce air leaks. Case 5: A 27-week girl with RDS improved after surfactant. On day 3 oxygen need rises again. HR 172, BP 45/18, bounding pulses, active precordium, continuous murmur, urine output falling.'
+          },
+          {
+            id: 37,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the most likely cause?',
+            options: ['A) Transient tachypnea', 'B) Hemodynamically significant PDA', 'C) Tetralogy of Fallot', 'D) Surfactant overdose'],
+            correctIndex: 1,
+            explanation: 'Wide pulse pressure and murmur after RDS improves suggest PDA.'
+          },
+          {
+            id: 38,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which test confirms it?',
+            options: ['A) Electroencephalogram', 'B) Barium swallow', 'C) Echocardiography', 'D) Cranial ultrasound'],
+            correctIndex: 2,
+            explanation: 'Echo shows duct size, shunt direction and hemodynamic effect.'
+          },
+          {
+            id: 39,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'If drug closure is chosen, what is the mechanism?',
+            options: ['A) Infusion of prostaglandin E1', 'B) Release of nitric oxide', 'C) Blockade of beta receptors', 'D) Inhibition of prostaglandin synthesis'],
+            correctIndex: 3,
+            explanation: 'Ibuprofen, indomethacin and paracetamol lower prostaglandins that keep the duct open. Case 6: A 34-week boy has grunting at 1 h. Membranes ruptured 30 h before birth; mother\'s T 38.6 C. HR 180, RR 70, T 35.9 C, capillary refill 4 s. CXR: diffuse granular opacities.'
+          },
+          {
+            id: 40,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which diagnosis must not be missed?',
+            options: ['A) Bronchopulmonary dysplasia', 'B) Milk aspiration', 'C) Bronchiolitis', 'D) Early-onset GBS pneumonia and sepsis'],
+            correctIndex: 3,
+            explanation: 'Infection can look identical to RDS on x-ray; shock and maternal fever point to sepsis.'
+          },
+          {
+            id: 41,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best workup and treatment?',
+            options: ['A) Sputum culture, then oral amoxicillin', 'B) Blood culture, then ampicillin and gentamicin', 'C) Observation for 24 hours', 'D) CT chest before any drug'],
+            correctIndex: 1,
+            explanation: 'Culture, then start empirical antibiotics without delay.'
+          },
+          {
+            id: 42,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Can surfactant still be considered?',
+            options: ['A) No, it is contraindicated in sepsis', 'B) Only after 7 days of antibiotics', 'C) Yes, infection can inactivate surfactant', 'D) Only if the infant is term'],
+            correctIndex: 2,
+            explanation: 'Surfactant may help RDS complicated by congenital pneumonia. Case 7: A 25-week girl, 750 g, is ventilated after surfactant. At 40 h she becomes mottled and hypotonic. BP 28/16, Hct falls from 46% to 30%, pH 7.10, anterior fontanelle tense.'
+          },
+          {
+            id: 43,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the most likely complication?',
+            options: ['A) Intraventricular hemorrhage', 'B) Bronchopulmonary dysplasia', 'C) Retinopathy of prematurity', 'D) Necrotizing enterocolitis'],
+            correctIndex: 0,
+            explanation: 'Acute anemia, acidosis and tense fontanelle indicate severe IVH.'
+          },
+          {
+            id: 44,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best bedside test?',
+            options: ['A) Skull x-ray', 'B) Chest ultrasound', 'C) Cranial ultrasound', 'D) Fundus examination'],
+            correctIndex: 2,
+            explanation: 'Ultrasound through the fontanelle is safe and done at the cot side.'
+          },
+          {
+            id: 45,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which prenatal measure would have lowered this risk?',
+            options: ['A) Early cord clamping', 'B) Maternal aspirin at term', 'C) Maternal insulin', 'D) Antenatal corticosteroids'],
+            correctIndex: 1,
+            explanation: 'Antenatal steroids reduce RDS, IVH, NEC and death. Case 8: A former 26-week boy is now 8 weeks old. He needed 3 weeks of ventilation. At 34 weeks corrected age he still needs 30% oxygen. RR 66, retractions, CXR shows hazy areas and cystic lucencies. [01/01/2027 10:41 AM] Ahmed Hisham: Q47. What is the developing condition? A) Congenital pneumonia B) Bronchopulmonary dysplasia C) Asthma D) Recurrent RDS Prolonged oxygen and ventilation after RDS with cystic CXR change suggest BPD.'
+          },
+          {
+            id: 46,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What are the main contributors?',
+            options: ['A) Immaturity, ventilator injury and oxygen toxicity', 'B) Vitamin K lack and jaundice', 'C) Lung fluid and term cesarean', 'D) Insulin excess and late cord clamping'],
+            correctIndex: 0,
+            explanation: 'BPD reflects arrested alveolar growth plus inflammation and injury.'
+          },
+          {
+            id: 47,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which screening is also essential for him?',
+            options: ['A) Sweat test every week', 'B) Eye examination for retinopathy', 'C) Colonoscopy', 'D) Bone marrow biopsy'],
+            correctIndex: 1,
+            explanation: 'Very preterm infants given oxygen need scheduled retinopathy screening. Case 9: A 30-week girl with RDS is on CPAP 6 cm H2O. At 6 h: FiO2 0.28, SpO2 93%, RR 62, mild retractions, pH 7.30, PaCO2 50, BP normal.'
+          },
+          {
+            id: 48,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best next step?',
+            options: ['A) Continue CPAP and monitor closely', 'B) Intubate immediately', 'C) Give inhaled nitric oxide', 'D) Stop all support'],
+            correctIndex: 0,
+            explanation: 'She is stable below the usual surfactant threshold of FiO2 0.30.'
+          },
+          {
+            id: 49,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the expected natural course of RDS?',
+            options: ['A) Worsens steadily for one month', 'B) Begins after one week', 'C) Resolves fully within 2 hours', 'D) Worsens for 2-3 days, then improves'],
+            correctIndex: 3,
+            explanation: 'Endogenous surfactant rises over the first days, so recovery often starts at 48-72 h.'
+          },
+          {
+            id: 50,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'How should early nutrition be given?',
+            options: ['A) Full bottle feeds at once', 'B) No fluids for 72 hours', 'C) IV nutrition with small milk feeds if stable', 'D) Water only for 5 days'],
+            correctIndex: 2,
+            explanation: 'Start parenteral nutrition early and add mother\'s milk when hemodynamically stable. Case 10: A 29-week twin B, male, is born after antepartum hemorrhage. Apgar 3 and 6. He needed mask ventilation. At 1 h: pH 7.08, PaO2 40, PaCO2 68, HCO3 18, CXR shows white-out lungs.'
+          },
+          {
+            id: 51,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which acid-base disorder is present?',
+            options: ['A) Metabolic alkalosis', 'B) Normal blood gas', 'C) Mixed respiratory and metabolic acidosis', 'D) Pure respiratory alkalosis'],
+            correctIndex: 2,
+            explanation: 'High CO2 and low bicarbonate both lower pH.'
+          },
+          {
+            id: 52,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'How does hypoxia with acidosis worsen RDS?',
+            options: ['A) Pulmonary vasoconstriction impairs surfactant synthesis', 'B) Pulmonary vasodilation floods alveoli', 'C) It closes the foramen ovale', 'D) It raises surfactant output'],
+            correctIndex: 0,
+            explanation: 'Poor perfusion of type II cells creates a vicious cycle of less surfactant.'
+          },
+          {
+            id: 53,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best next step?',
+            options: ['A) Start oral feeds', 'B) Give bicarbonate only', 'C) Use nasal oxygen only', 'D) Intubate, ventilate and give surfactant'],
+            correctIndex: 3,
+            explanation: 'Respiratory failure needs airway support and surfactant; fix ventilation first. Lesson 2: Transient Tachypnea of the Newborn and Meconium Aspiration Syndrome Section A: MCQs'
+          },
+          {
+            id: 54,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A boy born at 39 weeks by elective cesarean has RR 80 at 2 h, mild retractions and SpO2 91%. T and glucose are normal. What is the most likely diagnosis?',
+            options: ['A) Respiratory distress syndrome', 'B) Transient tachypnea of the newborn', 'C) Diaphragmatic hernia', 'D) Meconium aspiration syndrome'],
+            correctIndex: 1,
+            explanation: 'Term cesarean without labor with mild early tachypnea is typical of TTN.'
+          },
+          {
+            id: 55,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term girl born by cesarean without labor has tachypnea. What is the underlying mechanism?',
+            options: ['A) Delayed clearance of fetal lung fluid', 'B) Failure of the diaphragm to form', 'C) Chemical injury by meconium', 'D) Lack of surfactant from immaturity'],
+            correctIndex: 0,
+            explanation: 'Labor activates epithelial sodium channels that absorb lung fluid.'
+          },
+          {
+            id: 56,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 38-week boy has RR 78 since 1 h of life. CXR is ordered. Which finding best supports transient tachypnea?',
+            options: ['A) Coarse patchy opacities with hyperinflation', 'B) Gas-filled bowel in the chest', 'C) Reticulogranular lungs with air bronchograms', 'D) Fluid in the fissure with perihilar streaks'],
+            correctIndex: 2,
+            explanation: 'TTN shows vascular streaking, fissure fluid and mild hyperinflation. [01/01/2027 10:41 AM] Ahmed Hisham: Q59. A term girl with TTN has RR 74 and SpO2 89% on air. What is the best initial treatment? A) Extracorporeal membrane oxygenation B) Endotracheal surfactant C) Supplemental oxygen and monitoring D) High-dose dexamethasone TTN is self-limited: support oxygenation, temperature and glucose.'
+          },
+          {
+            id: 57,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term boy with suspected TTN breathes at 95 per minute. How should he be fed for now?',
+            options: ['A) Free water by mouth', 'B) IV fluids or tube feeds until RR improves', 'C) Breastfeeding on a strict schedule only', 'D) Large bottle feeds'],
+            correctIndex: 1,
+            explanation: 'Marked tachypnea raises aspiration risk with oral feeding.'
+          },
+          {
+            id: 58,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A student suggests furosemide for a term infant with TTN to remove lung water. What is the best response?',
+            options: ['A) Use it instead of oxygen', 'B) Not recommended, as it gives no proven benefit', 'C) Give it to every infant', 'D) Give it with surfactant'],
+            correctIndex: 1,
+            explanation: 'Diuretics do not shorten TTN and may disturb fluids and electrolytes.'
+          },
+          {
+            id: 59,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A woman, 30, at 37 weeks requests an elective repeat cesarean with no medical urgency. How can neonatal breathing problems best be reduced?',
+            options: ['A) Give newborn furosemide', 'B) Suction the infant deeply at birth', 'C) Wait until at least 39 weeks', 'D) Deliver today'],
+            correctIndex: 2,
+            explanation: 'Delaying elective cesarean to 39 weeks lowers TTN and RDS risk.'
+          },
+          {
+            id: 60,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term boy treated as TTN still needs 60% oxygen at 24 h and has a pre-post ductal SpO2 gap. What complication is likely?',
+            options: ['A) Persistent pulmonary hypertension', 'B) Bronchopulmonary dysplasia', 'C) Retinopathy of prematurity', 'D) Physiologic jaundice'],
+            correctIndex: 0,
+            explanation: 'So-called malignant TTN: high pulmonary resistance with right-to-left shunting.'
+          },
+          {
+            id: 61,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term girl with TTN has fever, lethargy and hypotension at 10 h. What is the next best step?',
+            options: ['A) Give furosemide', 'B) Start oral feeds', 'C) Reassure and discharge', 'D) Blood culture and empirical antibiotics'],
+            correctIndex: 3,
+            explanation: 'Systemic signs are not typical of TTN; evaluate for sepsis or pneumonia.'
+          },
+          {
+            id: 62,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 38-week boy has mild tachypnea from 1 h after cesarean. Which course best fits TTN?',
+            options: ['A) Oxygen dependence for 3 months', 'B) Worsening for 3 weeks', 'C) Resolution within about 72 hours', 'D) Onset after 1 week'],
+            correctIndex: 2,
+            explanation: 'TTN is transient, usually settling in 1 to 3 days.'
+          },
+          {
+            id: 63,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 42-week girl born through thick green fluid is limp and not breathing at birth. HR 80. What is the next best step?',
+            options: ['A) Give surfactant immediately', 'B) Suction mouth on the perineum and wait', 'C) Routine intubation for tracheal suction', 'D) Initial steps, then positive pressure ventilation'],
+            correctIndex: 3,
+            explanation: 'Do not delay ventilation for routine tracheal suction, even with meconium.'
+          },
+          {
+            id: 64,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 41-week boy born through meconium-stained fluid cries vigorously with good tone. HR 150. What is the best management?',
+            options: ['A) Endotracheal suctioning', 'B) Routine newborn care with observation', 'C) Empirical surfactant', 'D) Gastric lavage'],
+            correctIndex: 1,
+            explanation: 'A vigorous infant needs no airway suction beyond what is required to clear obstruction.'
+          },
+          {
+            id: 65,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A post-term boy has cyanosis and a barrel chest 30 min after birth. Nails and cord are stained green. What is the most likely diagnosis?',
+            options: ['A) Meconium aspiration syndrome', 'B) Transient tachypnea', 'C) Tracheoesophageal fistula', 'D) Respiratory distress syndrome'],
+            correctIndex: 0,
+            explanation: 'Post-term birth, staining and hyperinflation indicate MAS.'
+          },
+          {
+            id: 66,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term girl has meconium aspiration. CXR is taken at 2 h. Which pattern is most expected?',
+            options: ['A) Coarse patchy opacities with hyperinflation', 'B) Uniform ground glass with low volumes', 'C) Fluid in fissures only', 'D) Normal lungs with a large thymus'],
+            correctIndex: 0,
+            explanation: 'Mixed atelectasis and air trapping give a patchy, overinflated film.'
+          },
+          {
+            id: 67,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'An infant with MAS has partial airway obstruction. Which mechanism explains the overinflated lung?',
+            options: ['A) Complete resorption collapse', 'B) Lymphatic overgrowth', 'C) Absent type I cells', 'D) Ball-valve air trapping'],
+            correctIndex: 2,
+            explanation: 'Air enters on inspiration but is trapped on expiration. [01/01/2027 10:41 AM] Ahmed Hisham: Q71. A term boy ventilated for MAS suddenly becomes cyanosed with absent left breath sounds. What is the most likely complication? A) Necrotizing enterocolitis B) Patent ductus arteriosus C) Pneumothorax D) Intraventricular hemorrhage Air trapping in MAS predisposes to air leak.'
+          },
+          {
+            id: 68,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 41-week girl with MAS has right hand SpO2 95% and foot SpO2 78%. What explains the difference?',
+            options: ['A) Poor probe contact only', 'B) Right-to-left shunt across the ductus', 'C) Left-to-right shunt across a VSD', 'D) Peripheral venous pooling'],
+            correctIndex: 1,
+            explanation: 'Pulmonary hypertension sends deoxygenated blood through the duct to the lower body.'
+          },
+          {
+            id: 69,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term boy with MAS and echo-proven pulmonary hypertension stays hypoxemic despite optimal ventilation. What is the next therapy?',
+            options: ['A) Oral sildenafil only at home', 'B) Inhaled nitric oxide', 'C) Inhaled salbutamol', 'D) Intravenous indomethacin'],
+            correctIndex: 1,
+            explanation: 'Inhaled NO selectively dilates pulmonary vessels in term infants with PPHN.'
+          },
+          {
+            id: 70,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A term girl with severe MAS remains critically hypoxemic despite ventilation, surfactant and nitric oxide. What is the next option?',
+            options: ['A) Nasal cannula', 'B) Head box oxygen', 'C) ECMO', 'D) Exchange transfusion'],
+            correctIndex: 2,
+            explanation: 'ECMO is rescue therapy for refractory reversible respiratory failure.'
+          },
+          {
+            id: 71,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A ventilated term boy with MAS has worsening oxygenation and diffuse opacities. Why can surfactant help?',
+            options: ['A) It dissolves meconium fully', 'B) Term infants make no surfactant', 'C) It closes the ductus', 'D) Meconium inactivates native surfactant'],
+            correctIndex: 3,
+            explanation: 'Bile acids, lipids and proteins in meconium inhibit surfactant.'
+          },
+          {
+            id: 72,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A woman, 33, is at 41 weeks with an uncomplicated pregnancy. Which measure best lowers the risk of meconium aspiration?',
+            options: ['A) Offer induction and monitor the fetus', 'B) Wait until 43 weeks', 'C) Give antenatal betamethasone', 'D) Plan routine neonatal tracheal suction'],
+            correctIndex: 0,
+            explanation: 'Avoiding post-term pregnancy and fetal hypoxia reduces MAS.'
+          },
+          {
+            id: 73,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A fetus at 41 weeks has recurrent late decelerations and then passes meconium. What drives gasping and aspiration?',
+            options: ['A) Fetal anemia of prematurity', 'B) Excess surfactant', 'C) Fetal hypoxia and acidosis', 'D) Maternal hyperglycemia alone'],
+            correctIndex: 2,
+            explanation: 'Hypoxia triggers meconium passage and deep gasping before or at birth.'
+          },
+          {
+            id: 74,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A newborn with MAS has fever and a high immature neutrophil ratio. Mother had chorioamnionitis. What should be added?',
+            options: ['A) Empirical IV antibiotics after cultures', 'B) Antifungal prophylaxis only', 'C) Antivirals only', 'D) No treatment'],
+            correctIndex: 0,
+            explanation: 'Use antibiotics when infection is suspected; culture first, then review.'
+          },
+          {
+            id: 75,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 40-week girl had Apgar 2 and 4 with thick meconium. At 2 h she is lethargic with seizures. What else must be assessed?',
+            options: ['A) Breast milk jaundice', 'B) Hypoxic-ischemic encephalopathy for cooling', 'C) Retinopathy of prematurity', 'D) Congenital cataract'],
+            correctIndex: 1,
+            explanation: 'Therapeutic hypothermia must start within 6 h when criteria are met.'
+          },
+          {
+            id: 76,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'A 35-week boy and a 41-week boy both have distress. Which feature most favors MAS over TTN?',
+            options: ['A) Fluid line in the minor fissure', 'B) Recovery within one day', 'C) Mild tachypnea without grunting', 'D) Severe hypoxemia with green-stained skin'],
+            correctIndex: 3,
+            explanation: 'Meconium staining and severe illness favor MAS. Section B: Clinical Cases Case 1: A boy is born at 38 weeks by elective cesarean without labor to a woman, 28. Apgar 8 and 9. At 2 h: T 36.8 C, HR 150, RR 82, SpO2 91%, mild retractions, no grunting. Glucose 70 mg/dL.'
+          },
+          {
+            id: 77,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the most likely diagnosis?',
+            options: ['A) Congenital pneumonia', 'B) Transient tachypnea of the newborn', 'C) Respiratory distress syndrome', 'D) Meconium aspiration syndrome'],
+            correctIndex: 1,
+            explanation: 'Mild distress after term cesarean without labor suggests TTN.'
+          },
+          {
+            id: 78,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What would the chest x-ray most likely show?',
+            options: ['A) Perihilar streaks and fissure fluid', 'B) Bowel loops in the chest', 'C) Coarse patches and pneumothorax', 'D) Air bronchograms and white lungs'],
+            correctIndex: 3,
+            explanation: 'These signs reflect retained lung fluid. [01/01/2027 10:41 AM] Ahmed Hisham: Q83. What is the best management? A) Intubation and surfactant B) Immediate ECMO C) Steroids and diuretics D) Oxygen as needed and observation Supportive care is enough in most cases. Case 2: A girl, 37 weeks, born by cesarean to a mother with asthma, has RR 76 at 3 h. SpO2 92% on 25% oxygen. CXR: prominent vascular markings, mild cardiomegaly. She is warm and well perfused.'
+          },
+          {
+            id: 79,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which factor most contributes to her illness?',
+            options: ['A) Left heart obstruction', 'B) Aspiration of meconium', 'C) Impaired absorption of lung fluid', 'D) Surfactant protein B deficiency'],
+            correctIndex: 2,
+            explanation: 'Birth without labor leaves fluid in the lungs.'
+          },
+          {
+            id: 80,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'How does labor normally help the fetal lung?',
+            options: ['A) It destroys type II cells', 'B) Insulin increases fluid secretion', 'C) Prostaglandins close the airways', 'D) Catecholamines switch on sodium absorption'],
+            correctIndex: 3,
+            explanation: 'Sodium moves out of alveoli and water follows.'
+          },
+          {
+            id: 81,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What outcome should the parents expect?',
+            options: ['A) Certain chronic lung disease', 'B) Surgery within a week', 'C) Recovery usually within 2-3 days', 'D) Lifelong oxygen need'],
+            correctIndex: 2,
+            explanation: 'TTN has an excellent prognosis. Case 3: A term boy managed as TTN is 20 h old. Oxygen need has risen to 65%. RR 90, HR 170. Right hand SpO2 93%, foot 80%. CXR shows fluid in fissures with no focal opacity.'
+          },
+          {
+            id: 82,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What complication has developed?',
+            options: ['A) Duodenal atresia', 'B) Persistent pulmonary hypertension', 'C) Bronchiolitis', 'D) Retinopathy of prematurity'],
+            correctIndex: 1,
+            explanation: 'A pre-post ductal gap indicates right-to-left shunting.'
+          },
+          {
+            id: 83,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best diagnostic test?',
+            options: ['A) Echocardiography', 'B) Sweat chloride test', 'C) Cranial CT', 'D) Barium enema'],
+            correctIndex: 0,
+            explanation: 'Echo shows pulmonary pressure and excludes cyanotic heart disease.'
+          },
+          {
+            id: 84,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the next best step?',
+            options: ['A) Discharge with follow-up', 'B) Escalate care in NICU and treat the hypertension', 'C) Give furosemide only', 'D) Give oral feeds and stop oxygen'],
+            correctIndex: 1,
+            explanation: 'Optimize ventilation and oxygen; consider inhaled nitric oxide. Case 4: A 36-week girl has tachypnea after cesarean. Mother\'s membranes ruptured 24 h earlier with fever 38.4 C. At 4 h: T 38.2 C, HR 185, RR 88, poor feeding, capillary refill 4 s.'
+          },
+          {
+            id: 85,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which statement is most appropriate?',
+            options: ['A) This is BPD', 'B) This is classic uncomplicated TTN', 'C) No evaluation is needed', 'D) Sepsis must be excluded before calling it TTN'],
+            correctIndex: 3,
+            explanation: 'TTN is a diagnosis of exclusion when red flags exist.'
+          },
+          {
+            id: 86,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the next best step?',
+            options: ['A) Cultures and empirical ampicillin-gentamicin', 'B) Wait 72 hours', 'C) Furosemide and feeding', 'D) Oral antibiotic at home'],
+            correctIndex: 0,
+            explanation: 'Treat suspected early-onset sepsis at once.'
+          },
+          {
+            id: 87,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which organism is a leading cause here?',
+            options: ['A) Rotavirus', 'B) Bordetella pertussis', 'C) Group B Streptococcus', 'D) Mycoplasma pneumoniae'],
+            correctIndex: 2,
+            explanation: 'GBS and E. coli lead early-onset neonatal sepsis. Case 5: A 42-week boy is born after fetal distress through thick meconium. He is limp, apneic, HR 70. Skin, nails and cord are green. A trained resuscitation team is present.'
+          },
+          {
+            id: 88,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the priority?',
+            options: ['A) Routine tracheal suction before any breath', 'B) Chest x-ray first', 'C) Umbilical antibiotics first', 'D) Effective lung ventilation within the first minute'],
+            correctIndex: 3,
+            explanation: 'Ventilation takes priority in a non-breathing infant.'
+          },
+          {
+            id: 89,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'HR remains 70 and the chest does not rise despite mask adjustments. Next?',
+            options: ['A) Place an airway and suction if obstructed', 'B) Start feeds', 'C) Give oral glucose', 'D) Stop resuscitation'],
+            correctIndex: 0,
+            explanation: 'Tracheal suction is for an airway obstructed enough to block ventilation.'
+          },
+          {
+            id: 90,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which prenatal factor most likely contributed?',
+            options: ['A) Early term elective cesarean', 'B) Post-term pregnancy with fetal hypoxia', 'C) Female sex', 'D) Maternal vitamin K intake'],
+            correctIndex: 2,
+            explanation: 'Post-maturity and distress favor meconium passage and aspiration. Case 6: A 41-week girl born through meconium has RR 90, grunting, cyanosis and a barrel chest at 1 h. SpO2 82%. ABG: pH 7.20, PaCO2 60, PaO2 42. CXR: patchy opacities and hyperinflation. [01/01/2027 10:41 AM] Ahmed Hisham: Q96. What is the diagnosis? A) Respiratory distress syndrome B) Transient tachypnea C) Meconium aspiration syndrome D) Laryngomalacia History, hyperinflation and patchy film are typical.'
+          },
+          {
+            id: 91,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best respiratory management?',
+            options: ['A) Nasal saline drops', 'B) Admit to NICU and ventilate if failing', 'C) Chest physiotherapy alone', 'D) Observe in the nursery'],
+            correctIndex: 1,
+            explanation: 'Acidosis with hypoxemia shows failure needing advanced support.'
+          },
+          {
+            id: 92,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which ventilator risk needs most attention?',
+            options: ['A) Air trapping with pneumothorax', 'B) Apnea of prematurity', 'C) Ductal closure', 'D) Hypothyroidism'],
+            correctIndex: 0,
+            explanation: 'Allow adequate expiratory time and avoid excess pressure. Case 7: A term boy with MAS is ventilated with FiO2 0.9. Right hand SpO2 88%, foot 70%. BP 48/28. Echo shows high pulmonary pressure with right-to-left ductal shunt and normal anatomy.'
+          },
+          {
+            id: 93,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the diagnosis?',
+            options: ['A) Large VSD with heart failure', 'B) Transposition of great arteries', 'C) Persistent pulmonary hypertension of the newborn', 'D) Coarctation repair'],
+            correctIndex: 2,
+            explanation: 'Echo confirms PPHN without structural disease.'
+          },
+          {
+            id: 94,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which specific therapy is indicated?',
+            options: ['A) Prostaglandin inhibitor', 'B) Beta blocker', 'C) Inhaled steroid', 'D) Inhaled nitric oxide'],
+            correctIndex: 3,
+            explanation: 'NO relaxes pulmonary vascular smooth muscle via cGMP.'
+          },
+          {
+            id: 95,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which supportive measure is also important?',
+            options: ['A) Restrict all oxygen', 'B) Provoke acidosis', 'C) Maintain systemic blood pressure', 'D) Induce marked hypothermia without HIE'],
+            correctIndex: 2,
+            explanation: 'Adequate systemic pressure reduces right-to-left shunting. Case 8: A post-term girl with MAS is on a ventilator. At 12 h oxygenation worsens, opacities increase, and there is no pneumothorax. Cultures are pending. Perfusion is normal.'
+          },
+          {
+            id: 96,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which therapy may reduce the need for ECMO?',
+            options: ['A) Surfactant replacement', 'B) Bronchodilator syrup', 'C) Furosemide infusion', 'D) Vitamin A drops'],
+            correctIndex: 0,
+            explanation: 'Surfactant improves oxygenation when meconium has inactivated it.'
+          },
+          {
+            id: 97,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Why is secondary infection a concern?',
+            options: ['A) Ventilation prevents infection', 'B) Meconium is full of antibiotics', 'C) Term infants cannot get sepsis', 'D) Meconium can promote bacterial growth'],
+            correctIndex: 3,
+            explanation: 'Treat if infection is suspected and stop if it is excluded.'
+          },
+          {
+            id: 98,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'If hypoxemia is refractory to all therapy, what is next?',
+            options: ['A) Elective discharge', 'B) Referral for ECMO', 'C) Head box oxygen', 'D) Oral rehydration'],
+            correctIndex: 1,
+            explanation: 'Transfer early to an ECMO center. Case 9: A 40-week boy had cord pH 6.9 and thick meconium. Apgar 1, 3, 5. At 3 h he is hypotonic with weak suck and a seizure, and he needs ventilation for lung disease.'
+          },
+          {
+            id: 99,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which additional diagnosis is most important?',
+            options: ['A) Spinal muscular atrophy', 'B) Hypoxic-ischemic encephalopathy', 'C) Neonatal abstinence', 'D) Kernicterus'],
+            correctIndex: 1,
+            explanation: 'Acidosis, low Apgar and encephalopathy indicate HIE.'
+          },
+          {
+            id: 100,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What time-critical treatment applies?',
+            options: ['A) Therapeutic hypothermia within 6 hours', 'B) Steroids at 7 days', 'C) Phototherapy at 24 hours', 'D) Warming to 38.5 C'],
+            correctIndex: 0,
+            explanation: 'Cooling lowers death and disability in eligible infants.'
+          },
+          {
+            id: 101,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'Which labs need close monitoring?',
+            options: ['A) Lipid profile only', 'B) HbA1c only', 'C) Thyroid antibodies only', 'D) Glucose, electrolytes, gases and coagulation'],
+            correctIndex: 3,
+            explanation: 'Asphyxia injures several organs. Case 10: A woman, 35, at 41 weeks 5 days has reduced fetal movements. Oligohydramnios is seen, and the tracing shows late decelerations. Membranes rupture with thick green fluid.'
+          },
+          {
+            id: 102,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'What is the best obstetric step?',
+            options: ['A) Wait one more week', 'B) Give antenatal steroids and wait', 'C) Expedite delivery with a neonatal team present', 'D) Give tocolysis and send home'],
+            correctIndex: 2,
+            explanation: 'Post-term distress needs timely delivery and skilled resuscitation.'
+          },
+          {
+            id: 103,
+            specialty: 'Respiratory Distress Syndrome (Hyaline Membrane Disease)',
+            stem: 'If the baby is born vigorous, what is next?',
+            options: ['A) Intubate for suctioning', 'B) Stay with mother under close observation', 'C) Give surfactant', 'D) Start ECMO'],
+            correctIndex: 0,
+            explanation: 'Vigorous infants need no routine intubation. [01/01/2027 10:41 AM] Ahmed Hisham: Q110. Which sign in the next hours should prompt NICU admission? A) Grunting with cyanosis B) Passage of meconium C) Brief sneezing D) Sleeping after a feed Distress can appear after birth and progress quickly.'
           }
         ]
       }
